@@ -10,19 +10,19 @@ Python版とJava版があります。
 ### Python版：`janken.py`
 1. **ターミナル(またはコマンドプロンプト)でフォルダに移動**
 2. **以下を実行**
-```python
-python janken.py
-```
+    ```python
+    python janken.py
+    ```
 ### Java版：`janken.java`
 1. **ターミナル(またはコマンドプロンプト)でフォルダに移動**
 2. **コンパイル**
-```java
-java janken.java
-```
+    ```java
+    java janken.java
+    ```
 3. **実行**
-```java
-java janken
-```
+    ```java
+    java janken
+    ```
 ## 遊び方
 1. **プログラムを実行すると、手の選択肢が表示されます。**
 2. **数字で手を入力します：**
